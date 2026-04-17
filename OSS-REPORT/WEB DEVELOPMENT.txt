@@ -1,0 +1,28 @@
+1. Introduction
+
+Open Source Software (OSS) plays a key role in modern web development. It allows developers to build applications faster using freely available tools and frameworks. Web development has evolved from simple static pages to complex, interactive applications.
+
+This report focuses on Web Development, especially React, and analyzes a popular GitHub project related to it.
+
+2. Area of Interest: Web Development
+
+My area of interest is Web Development, particularly frontend development using modern JavaScript frameworks.
+
+Web development involves creating websites and web applications that run in a browser. It is mainly divided into:
+
+3.Key Areas:
+1.Frontend DevelopmenT: User interface (HTML, CSS, JavaScript)
+
+2.Backend Development: Server-side logic (Node.js, databases)
+
+3.Full Stack Development: Combination of both frontend and backend
+
+4.Importance of OSS in Web Development:
+
+1.Provides free frameworks like React, Angular, and Vue
+
+2.Helps developers build faster and more efficiently
+
+3.Encourages collaboration and community contribution.
+
+
